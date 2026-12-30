@@ -11,6 +11,6 @@
     }
   },
   "scripts": {
-    "build": "node init && tsc"
+    "build": "tsc"
   }
 }
